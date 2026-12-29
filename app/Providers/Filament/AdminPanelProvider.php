@@ -31,6 +31,34 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
 
+            ->brandName(
+    new HtmlString(
+        '<div style="
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        ">
+            <img
+                src="' . asset('images/logo-qripaa.png') . '"
+                alt="QRIPA"
+                style="
+                    width: 42px;
+                    height: 42px;
+                    object-fit: contain;
+                    display: block;
+                "
+            >
+            <span style="
+                font-size: 20px;
+                font-weight: 700;
+                color: #111827;
+            ">
+                QRIPA
+            </span>
+        </div>'
+    )
+)
             ->viteTheme('resources/css/filament/admin/theme.css')
 
             ->renderHook(
